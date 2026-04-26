@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Core ML build artifacts (~400 MB; ship as a GitHub Release asset, not in git)
+*.mlpackage/
+*.mlmodel
+*.mlmodelc/
+*.zip
+
+# Demucs weights cache (downloaded on first run)
+~/.cache/torch/hub/checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build / dist
+build/
+dist/
+*.egg
